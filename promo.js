@@ -35,7 +35,7 @@ var WHATSAPP = "77719651717";
   d.getElementById("f").addEventListener("submit", function (ev) {
     ev.preventDefault();
     var f = ev.target, msg = d.getElementById("msg");
-    var text = "Здравствуйте! Хочу записаться на экскурсию «Казахский театр». " +
+    var text = "Здравствуйте! Хочу записаться на экскурсию «Когда история выходит на сцену». " +
       "Имя: " + f.n.value + ". Дата: " + (f.d.value || "не указана") + ". Человек: " + f.c.value + ".";
     if (WHATSAPP === "77000000000") {
       msg.textContent = "Сначала впишите номер WhatsApp в начале файла promo.js.";
